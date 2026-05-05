@@ -1,7 +1,7 @@
 tyro
 pygame
 vidmaker
-opencv-python==4.5.5.64
+opencv-python==4.8.1.78
 stable-baselines3
 captum
 ocatari
@@ -11,4 +11,4 @@ tensorboard
 rtpt
 wandb
 gymnasium[atari, accept-rom-license]
-torch==2.4.0
+torch==2.8.0
