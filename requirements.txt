@@ -11,4 +11,4 @@ tensorboard
 rtpt
 wandb
 gymnasium[atari, accept-rom-license]
-torch==2.4.0
+torch==2.12.0
